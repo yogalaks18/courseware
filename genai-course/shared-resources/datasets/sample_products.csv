@@ -1,0 +1,5 @@
+product_id,product_name,category,price,stock
+101,Notebook,Stationery,45,120
+102,Pen,Stationery,10,450
+103,USB Drive,Electronics,550,35
+104,Calculator,Electronics,380,52
